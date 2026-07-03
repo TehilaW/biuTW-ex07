@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python Cache & Compilation files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Configurations (may contain private API keys)
+config.json
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Lecture presentations & files (keep private)
+נספחים/
